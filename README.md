@@ -3,3 +3,4 @@ How to start
 This is a test in detached HEAD
 author 
 ##conflict
+ ## Some new section here
