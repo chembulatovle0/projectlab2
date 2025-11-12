@@ -3,3 +3,5 @@ How to start
 This is a test in detached HEAD
 author 
 ##conflict
+$$dasdasda
+#dfdfdfd
